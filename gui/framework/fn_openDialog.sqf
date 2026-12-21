@@ -8,6 +8,8 @@ params [
 	["_tabNameArray", nil, [[]]]
 ];
 
+if (dialog) then {closeDialog 2;};
+
 private _dialogHandle = createDialog ["RscDisplayEmpty", false];
 
 // [dialogHandle, anchorType, activeTab, [tab#1 ctrl, ctrl, ctrl, ...],[tab#2 ctrl, ...], ...]
