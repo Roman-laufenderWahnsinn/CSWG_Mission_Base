@@ -24,3 +24,5 @@
 // ==============================	CTRL Types	==============================
 #define GUI_CTRL_TYPE_CHECKBOX		77
 #define GUI_CTRL_CHECKBOX_UNCHECKED	0
+
+disableSerialization;

@@ -64,6 +64,7 @@ class CfgFunctions {
 			file = "gui\framework";
 			class addCheckBox {};
 			class addCombo {};
+			class addEdit {};
 			class addListBox {};
 			class addPicture {};
 			class addRectangle {};
