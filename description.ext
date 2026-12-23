@@ -78,6 +78,7 @@ class CfgFunctions {
 			class addRectangle {};
 			class addText {};
 			class addTextButton {};
+			class disableTab {};
 			class linkCtrls {};
 			class linkGetText {};
 			class openDialog {};

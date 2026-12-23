@@ -3,9 +3,12 @@
 if (!cswgFobEditor_dat_modeActive) exitWith {};
 
 private _playerPos = getPosWorld player;
-hintSilent ("You are in FOB editor mode.\n
-	Press F10 to open menu.\n
-	Name of FOB: "+cswgFobEditor_dat_name+"\n
-	Your position on map: "+str _playerPos);
+
+private _hintInfoString = "Press F10 to open menu.<br/>Name of FOB: "+cswgFobEditor_dat_name;
+{
+	_hintInfoString = _hintInfoString + "<br/>Missing core feature: "+_x;
+} forEach cswgFobEditor_arr_missingSettings;
+
+["FOB edit mode", _hintInfoString, [1, 1, 1, 1]] call cswgSpecial_fnc_coloredHints;
 sleep 1;
 [] spawn cswgFobEditor_fnc_hintInfoRenew;

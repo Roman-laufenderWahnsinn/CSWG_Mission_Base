@@ -4,6 +4,8 @@ params[
 	["_newFobName", "", [""]]
 ];
 
+// TODO: loading of FOB (currently creating new FOB always)
+
 if (cswgFobEditor_dat_modeActive) exitWith {
 	systemChat "FOB edit mode already open, close current to start new!";
 };
@@ -33,6 +35,7 @@ closeDialog 1;
 
 cswgFobEditor_dat_name = _newFobName;
 cswgFobEditor_dat_modeActive = true;
+cswgFobEditor_arr_missingSettings = ["fob area", "player spawn", "loadout table"];
 
 (findDisplay 46) displayAddEventHandler ["KeyDown", {
 	params ["_displayOrControl", "_key", "_shift", "_ctrl", "_alt"];
