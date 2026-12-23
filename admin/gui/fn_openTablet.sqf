@@ -12,12 +12,13 @@ private _fobList = ["todo"];
 private _button = [_tablet, [-0.64, -0.38, 0.4], "Change active FOB to:", {systemchat "WIP"}] call cswgGui_fnc_addTextButton;
 private _textHolder = [_tablet, [-0.2, -0.38, 0.4], _fobList, {}] call cswgGui_fnc_addCombo;
 [_button, _textHolder] call cswgGui_fnc_linkCtrls;
-_button = [_tablet, [-0.64, -0.30, 0.4], "Enter edit mode for FOB:", {systemchat "WIP"}] call cswgGui_fnc_addTextButton;
+_button = [_tablet, [-0.64, -0.30, 0.4], "Enter edit mode for FOB:", {
+		private _fobName = [_this] call cswgGui_fnc_linkGetText;
+		[_fobName] call cswgFobEditor_fnc_startEditorMode;}] call cswgGui_fnc_addTextButton;
 _textHolder = [_tablet, [-0.2, -0.30, 0.4], _fobList, {}] call cswgGui_fnc_addCombo;
 [_button, _textHolder] call cswgGui_fnc_linkCtrls;
 _button = [_tablet, [-0.64, -0.22, 0.4], "Create new FOB on land", {
 		private _fobName = [_this] call cswgGui_fnc_linkGetText;
-		[_fobName] call cswgFobEditor_fnc_startEditorMode;
-	}] call cswgGui_fnc_addTextButton;
+		[_fobName] call cswgFobEditor_fnc_startEditorMode;}] call cswgGui_fnc_addTextButton;
 _textHolder = [_tablet, [-0.2, -0.22, 0.4], "enter new fob name"] call cswgGui_fnc_addEdit;
 [_button, _textHolder] call cswgGui_fnc_linkCtrls;

@@ -62,6 +62,8 @@ class CfgFunctions {
 	class cswgFobEditor{
 		class fobEdit{
 			file = "fob\editor";
+			class hintInfoRenew {};
+			class openMenu {};
 			class startEditorMode {};
 		};
 	};
@@ -102,6 +104,7 @@ class CfgFunctions {
 		class special {
 			file = "special";
 			class checkIsAdmin {};
+			class coloredHints {};
 			class skipBriefingScreen {
 				preInit = 1;
 			};
