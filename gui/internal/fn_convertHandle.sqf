@@ -1,5 +1,6 @@
 // [whatToConvert] call cswgGuiI_fnc_convertHandle;
 // returns: handle or string, the opposite of given
+#include "..\defines.hpp"
 
 params[
 	["_toBeConverted", nil, [0, displayNull]]

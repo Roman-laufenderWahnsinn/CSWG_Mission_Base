@@ -18,6 +18,7 @@ cswgGui_dat_activeDialog = [_dialogHandle, _anchorType, -1, []];
 _dialogHandle displayAddEventHandler ["unload", {
 	cswgGui_dat_activeDialog = nil;
 	[_this # 0] call cswgGuiI_fnc_groupClearDisplay;
+	hintSilent "";
 	}];
 
 if (_type == GUI_TYPE_TABLET) then {

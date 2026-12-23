@@ -1,6 +1,5 @@
 // [_this] call cswgGuiI_fnc_groupUpdate;
 // important: should only be attached to controls and not used manualy
-
 #include "..\defines.hpp"
 
 // params depend on ctrl, therfore needs to be dynamic

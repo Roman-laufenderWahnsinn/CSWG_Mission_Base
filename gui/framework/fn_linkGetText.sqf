@@ -1,0 +1,13 @@
+// [_thisOfCtrl] call cswgGui_fnc_linkGetText;
+// returns: text of linked ctrl
+#include "..\defines.hpp"
+
+private _ctrl = _this # 0 # 0;
+private _text = "";
+{
+	if ((_x # 0) == _ctrl) exitWith {
+		_text = ctrlText (_x # 1);
+	};
+} forEach cswgGui_dat_linkedControls;
+
+_text

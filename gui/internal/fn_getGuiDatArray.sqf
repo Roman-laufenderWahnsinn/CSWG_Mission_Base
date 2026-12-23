@@ -1,5 +1,6 @@
 // [displayHandle] call cswgGuiI_fnc_getGuiDatArray;
 // returns: dat array of display
+#include "..\defines.hpp"
 
 params[
 	["_display", nil, [displayNull]]

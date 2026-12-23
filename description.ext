@@ -59,6 +59,12 @@ class CfgFunctions {
 			class spawnPlayer {};
 		};
 	};
+	class cswgFobEditor{
+		class fobEdit{
+			file = "fob\editor";
+			class startEditorMode {};
+		};
+	};
 	class cswgGui {
 		class framework {
 			file = "gui\framework";
@@ -70,6 +76,8 @@ class CfgFunctions {
 			class addRectangle {};
 			class addText {};
 			class addTextButton {};
+			class linkCtrls {};
+			class linkGetText {};
 			class openDialog {};
 			class selectTab {};
 			class setAdd {};
