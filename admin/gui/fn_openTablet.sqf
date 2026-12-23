@@ -8,8 +8,9 @@ private _tablet = [GUI_TYPE_TABLET, GUI_ANCHOR_CENTER, ["Admin panel", "FOB mana
 
 [_tablet, 1] call cswgGui_fnc_selectTab;
 [_tablet, [-0.64, -0.38, 0.4], "Change active FOB to:", {systemchat "WIP"}] call cswgGui_fnc_addTextButton;
-private _fobList = ["fob\list"] call cswgData_fnc_loadMapData;
+//private _fobList = ["fob\list"] call cswgData_fnc_loadMapData;
 [_tablet, [-0.2, -0.38, 0.4], _fobList, {}] call cswgGui_fnc_addCombo;
-[_tablet, [-0.64, -0.30, 0.4], "Enter edit mode for FOB:", {systemchat "WIP"}] call cswgGui_fnc_addTextButton;
 [_tablet, [-0.2, -0.30, 0.4], _fobList, {}] call cswgGui_fnc_addCombo;
+[_tablet, [-0.64, -0.30, 0.4], "Enter edit mode for FOB:", {systemchat "WIP"}] call cswgGui_fnc_addTextButton;
 [_tablet, [-0.64, -0.22, 0.4], "Create new FOB on land", {systemchat "WIP"}] call cswgGui_fnc_addTextButton;
+

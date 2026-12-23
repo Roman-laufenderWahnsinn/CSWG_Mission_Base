@@ -2,6 +2,7 @@ author			= "Trojan";
 onLoadName		= "CSWG Base Mission";
 onLoadMission	= "This is a custom scripted base for CSWG unit members.";
 //loadScreen		= "images\loadScreen.paa";
+missionGroup = "cswgData";
 
 respawn = 3;
 respawnDelay = 999999;
@@ -40,11 +41,16 @@ class CfgFunctions {
 	class cswgData{
 		class data {
 			file = "data";
-			class getLinkedFileNames {};
-			class getNamedEntryInArray {};
-			class loadData {};
-			class loadMapData {};
-			class preLoadData {};
+			class getData {};
+			class getMapData {};
+			class saveData {};
+			class saveMapData {};
+		};
+	};
+	class cswgEditor{
+		class editor{
+			file = "editor";
+			class showAreaOnMap;
 		};
 	};
 	class cswgFob{

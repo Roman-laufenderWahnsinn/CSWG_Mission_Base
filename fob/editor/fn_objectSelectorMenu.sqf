@@ -1,1 +1,0 @@
-// [] call cswgFobEditor_fnc_openSelectorMenu;
