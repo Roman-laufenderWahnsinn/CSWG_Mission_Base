@@ -50,7 +50,8 @@ class CfgFunctions {
 	class cswgEditor{
 		class editor{
 			file = "editor";
-			class showAreaOnMap;
+			class checkCircleInArea {};
+			class showAreaOnMap {};
 		};
 	};
 	class cswgFob{
