@@ -6,7 +6,7 @@ params[
 
 // TODO: loading of FOB (currently creating new FOB always)
 
-if (cswgFobEditor_dat_modeActive) exitWith {
+if (!(isNil "cswgFobEditor_dat_modeActive") and {cswgFobEditor_dat_modeActive}) exitWith {
 	systemChat "FOB edit mode already open, close current to start new!";
 };
 

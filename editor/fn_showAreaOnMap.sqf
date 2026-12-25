@@ -8,6 +8,7 @@ params[
 
 if(isNil "cswgEditor_dat_mapMarkersArray") then {
 	cswgEditor_dat_mapMarkersArray = [];
+	cswgEditor_dat_mapMarkersIndex = 0;
 };
 
 if ((_areaDataArray # 0) isEqualTo "circle area") then {
@@ -18,7 +19,7 @@ if ((_areaDataArray # 0) isEqualTo "circle area") then {
 	private _pos2D = _areaDataArray # 1;
 	private _range = _areaDataArray # 2;
 
-	private _markerName = "circle" + str (count cswgEditor_dat_mapMarkersArray);
+	private _markerName = str cswgEditor_dat_mapMarkersIndex + "circle";
 	private _markerElement = createMarkerLocal [_markerName, _pos2D];
 	_markerElement setMarkerColorLocal _color;
 	_markerElement setMarkerShapeLocal "ELLIPSE";
