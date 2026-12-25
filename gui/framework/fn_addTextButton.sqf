@@ -1,4 +1,4 @@
-// [parent, position3or4, text, code] call cswgGui_fnc_addTextButton;
+// [parent, position3or4, text, code, tooltip(opt)] call cswgGui_fnc_addTextButton;
 // returns: ctrl handle
 #include "..\defines.hpp"
 
@@ -6,7 +6,8 @@ params[
 	["_parent", nil,[displayNull]],
 	["_position", nil, [[]], [3, 4]],
 	["_text", "missing", [""]],
-	["_code", nil, [{}]]
+	["_code", nil, [{}]],
+	["_tooltip", nil, [""]]
 ];
 
 if (count _position == 3) then {
@@ -22,5 +23,9 @@ _position call cswgGuiI_fnc_position;
 
 _ctrlButton ctrlSetText _text;
 _ctrlButton ctrlAddEventHandler ["buttonClick", _code];
+
+if !(isNil "_tooltip") then {
+	_ctrlButton ctrlSetTooltip _tooltip;
+};
 
 _ctrlButton
