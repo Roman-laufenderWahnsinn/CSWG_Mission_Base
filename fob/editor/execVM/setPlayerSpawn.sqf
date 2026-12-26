@@ -6,7 +6,8 @@ private _range = parseNumber ([_this] call cswgGui_fnc_linkGetText);
 if ((_range < 1) || (_range > 10)) exitWith {
 	["Range is not in a valid range! Spawn not created.", "error"] call cswgSpecial_fnc_showMessage;
 };
-systemChat "Click on Map to set player spawn.";
+
+["Click on Map to set player spawn.", "info"] call cswgSpecial_fnc_showMessage;
 cswgFobEditor_dat_onMapClickFeature = "setting player spawn";
 openMap true;
 

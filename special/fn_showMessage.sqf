@@ -10,6 +10,11 @@ private _radioChannel = 0; // ToDo: add a info channel so we can display those t
 if (_type isEqualTo "error") then {
 	_radioChannel = cswgspecial_dat_errorRadio;
 };
+switch (_type) do {
+	case "error": {_radioChannel = cswgspecial_dat_errorRadio;};
+	case "info": {_radioChannel = cswgspecial_dat_infoRadio;};
+	default { };
+};
 
 
 player customChat [_radioChannel, _message];

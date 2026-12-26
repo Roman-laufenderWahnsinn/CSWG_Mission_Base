@@ -7,7 +7,7 @@ if (_range < 50) exitWith {
 	["Range is not sufficient! 50 or more needed. Area not created.", "error"] call cswgSpecial_fnc_showMessage;
 };
 
-systemChat "Click on Map to set FOB area centre.";
+["Click on Map to set FOB area centre.", "info"] call cswgSpecial_fnc_showMessage;
 cswgFobEditor_dat_onMapClickFeature = "setting FOB area centre";
 openMap true;
 
