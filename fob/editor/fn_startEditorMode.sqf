@@ -35,6 +35,7 @@ closeDialog 1;
 
 cswgFobEditor_dat_name = _newFobName;
 cswgFobEditor_dat_modeActive = true;
+cswgFobEditor_dat_onMapClickFeature = "none";
 cswgFobEditor_arr_missingSettings = ["fob area", "player spawn", "loadout table"];
 
 (findDisplay 46) displayAddEventHandler ["KeyDown", {

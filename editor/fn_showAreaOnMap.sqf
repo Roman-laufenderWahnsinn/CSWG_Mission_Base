@@ -11,7 +11,7 @@ if(isNil "cswgEditor_dat_mapMarkersArray") then {
 	cswgEditor_dat_mapMarkersArray = [];
 };
 
-if ((_areaDataArray # 0) isEqualTo "circle area") then {
+if ((_areaDataArray # 0) isEqualTo "circle") exitWith {
 	if ((count _areaDataArray) != 3) exitWith {
 		diag_log ("[cswg error] cswgEditor_fnc_showAreaOnMap: circle area with wrong count: "+(count _areaDataArray));
 		diag_log diag_stacktrace;

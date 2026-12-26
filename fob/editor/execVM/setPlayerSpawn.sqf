@@ -1,21 +1,24 @@
-// [pos2D, range] execVM "fob\editor\execVM\setPlayerSpawn.sqf";
+// [_this] execVM "fob\editor\execVM\setPlayerSpawn.sqf";
 
-params[
-	["_pos2D", nil, [[]], [2,3]],
-	["_range", 0, [0]]
-];
+closeDialog 1;
 
+private _range = parseNumber ([_this] call cswgGui_fnc_linkGetText);
 if ((_range < 1) || (_range > 10)) exitWith {
 	systemChat "Range is not in a valid range! Spawn not created.";
 };
-if (count _pos2D == 3) then {
-	_pos2D deleteAt 2;
-};
+systemChat "Click on Map to set player spawn.";
+cswgFobEditor_dat_onMapClickFeature = "setting player spawn";
 
-if !(["fobEditor_centre", _pos2D, _range] call cswgEditor_fnc_checkCircleInArea) exitWith {
-	systemChat "You are not in the fob area, spawn not created!";
+_range onMapSingleClick {
+	cswgFobEditor_dat_playerSpawn = ["player spawn", _pos, _this];
+	
+	private _area = [cswgFobEditor_dat_playerSpawn # 1, _this] call cswgEditor_fnc_createCircleArea;
+	[_area, "#(0,1,0,0.5)", "fobEditor_playerSpawn"] call cswgEditor_fnc_showAreaOnMap;
+	if !(["fobEditor_playerSpawn", "fobEditor_centre"] call cswgEditor_fnc_checkAreaIsInArea) exitWith {
+		systemChat "Spawn area is not in fob area, spawn area needs to be fully in fob area.";
+		cswgFobEditor_dat_playerSpawn = nil;
+	};
+	cswgFobEditor_arr_missingSettings deleteAt (cswgFobEditor_arr_missingSettings find "player spawn");
+	cswgFobEditor_dat_onMapClickFeature = "none";
+	onMapSingleClick "";
 };
-
-cswgFobEditor_dat_playerSpawn = ["player spawn", _pos2D, _range];
-diag_log cswgFobEditor_dat_playerSpawn;
-cswgFobEditor_arr_missingSettings deleteAt (cswgFobEditor_arr_missingSettings find "player spawn");
