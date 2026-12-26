@@ -8,12 +8,20 @@ cswgFobEditor_ctrl_canOtherEdit = [_tablet, [-0.64, -0.32, 0.4], "Can other edit
 private _button = [_tablet, [-0.64, -0.26, 0.5], "Set up FOB center on my position", {
 	_this execVM "fob\editor\execVM\setFobArea.sqf";
 }] call cswgGui_fnc_addTextButton;
-private _textHolder = [_tablet, [-0.13, -0.26, 0.2], "meters", "This is the range of the circle in meters."] call cswgGui_fnc_addEdit;
+private _meters = "meters";
+if !(isNil "cswgFobEditor_dat_areaOfFob") then {
+	_meters = str (cswgFobEditor_dat_areaOfFob # 2);
+};
+private _textHolder = [_tablet, [-0.13, -0.26, 0.2], _meters, "This is the range of the circle in meters."] call cswgGui_fnc_addEdit;
 [_button, _textHolder] call cswgGui_fnc_linkCtrls;
 private _button = [_tablet, [-0.64, -0.20, 0.5], "Set player spawn on my position", {
 	_this execVM "fob\editor\execVM\setPlayerSpawn.sqf";
 }] call cswgGui_fnc_addTextButton;
-private _textHolder = [_tablet, [-0.13, -0.20, 0.2], "meters", "Range of spawn. Should be around 5-10."] call cswgGui_fnc_addEdit;
+private _meters = "meters";
+if !(isNil "cswgFobEditor_dat_playerSpawn") then {
+	_meters = str (cswgFobEditor_dat_playerSpawn # 2);
+};
+private _textHolder = [_tablet, [-0.13, -0.20, 0.2], _meters, "Range of spawn. Should be around 5-10."] call cswgGui_fnc_addEdit;
 [_tablet, _button, "needArea"] call cswgGui_fnc_setAdd;
 [_tablet, _textHolder, "needArea"] call cswgGui_fnc_setAdd;
 [_button, _textHolder] call cswgGui_fnc_linkCtrls;

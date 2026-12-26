@@ -4,11 +4,12 @@ closeDialog 1;
 
 private _range = parseNumber ([_this] call cswgGui_fnc_linkGetText);
 if (_range < 50) exitWith {
-	systemChat "Range is not sufficient! 50 or more needed. Area not created."
+	["Range is not sufficient! 50 or more needed. Area not created.", "error"] call cswgSpecial_fnc_showMessage;
 };
 
 systemChat "Click on Map to set FOB area centre.";
 cswgFobEditor_dat_onMapClickFeature = "setting FOB area centre";
+openMap true;
 
 _range onMapSingleClick {
 	cswgFobEditor_dat_areaOfFob = ["circle", _pos, _this];

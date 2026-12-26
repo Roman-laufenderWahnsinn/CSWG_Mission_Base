@@ -109,6 +109,7 @@ class CfgFunctions {
 			file = "special";
 			class checkIsAdmin {};
 			class coloredHints {};
+			class showMessage {};
 			class skipBriefingScreen {
 				preInit = 1;
 			};
