@@ -1,10 +1,12 @@
-// [areaDataArray, color, name] call cswgEditor_fnc_showAreaOnMap;
+// [areaDataArray, color, name, mapInfo(opt)] call cswgEditor_fnc_showAreaOnMap;
 // Note: we need the array as parameter in one as the buildup of the data depends stronly on the type
 
 params[
 	["_areaDataArray", nil, [[]]],
 	["_color", "#(1,0,1,1)", [""]],
-	["_name", "", [""]]
+	["_name", "", [""]],
+	["_mapInfo", nil, [""]],
+	["_icon", nil, [""]]
 ];
 
 if(isNil "cswgEditor_dat_mapMarkersArray") then {
@@ -25,5 +27,9 @@ if ((_areaDataArray # 0) isEqualTo "circle") exitWith {
 	_markerElement setMarkerShapeLocal "ELLIPSE";
 	_markerElement setMarkerSizeLocal [_range, _range];
 	_markerElement setMarkerBrushLocal "DiagGrid";
+
+	if !(isNil "_mapInfo") then {
+		[_pos2D, _color, _name, _mapInfo, _icon] call cswgEditor_fnc_addMapInfo;
+	};
 };
 

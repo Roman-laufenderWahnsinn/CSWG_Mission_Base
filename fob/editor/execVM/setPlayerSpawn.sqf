@@ -13,7 +13,7 @@ _range onMapSingleClick {
 	cswgFobEditor_dat_playerSpawn = ["player spawn", _pos, _this];
 	
 	private _area = [cswgFobEditor_dat_playerSpawn # 1, _this] call cswgEditor_fnc_createCircleArea;
-	[_area, "#(0,1,0,0.5)", "fobEditor_playerSpawn"] call cswgEditor_fnc_showAreaOnMap;
+	[_area, "#(0,1,0,0.4)", "fobEditor_playerSpawn", "player spawn", "loc_meet"] call cswgEditor_fnc_showAreaOnMap;
 	if !(["fobEditor_playerSpawn", "fobEditor_centre"] call cswgEditor_fnc_checkAreaIsInArea) exitWith {
 		systemChat "Spawn area is not in fob area, spawn area needs to be fully in fob area.";
 		cswgFobEditor_dat_playerSpawn = nil;

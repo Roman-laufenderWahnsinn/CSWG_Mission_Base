@@ -3,7 +3,7 @@
 
 private _tablet = [GUI_TYPE_TABLET, GUI_ANCHOR_CENTER, ["General FOB data", "Prefabs add/remove", "Props add/remove"]] call cswgGui_fnc_openDialog;
 
-[_tablet, [-0.64, -0.38, 0.6], "Name of FOB: "+cswgFobEditor_dat_name] call cswgGui_fnc_addText;
+[_tablet, [-0.64, -0.38, 0.6], "Name of FOB: "+cswgFobEditor_str_name] call cswgGui_fnc_addText;
 cswgFobEditor_ctrl_canOtherEdit = [_tablet, [-0.64, -0.32, 0.4], "Can other edit FOB?"] call cswgGui_fnc_addCheckBox;
 private _button = [_tablet, [-0.64, -0.26, 0.5], "Set up FOB center on my position", {
 	_this execVM "fob\editor\execVM\setFobArea.sqf";
