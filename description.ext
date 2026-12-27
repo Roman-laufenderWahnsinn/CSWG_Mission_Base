@@ -1,6 +1,6 @@
-author			= "Trojan";
-onLoadName		= "CSWG Base Mission";
-onLoadMission	= "This is a custom scripted base for CSWG unit members.";
+author = "Trojan";
+onLoadName = "CSWG Base Mission";
+onLoadMission = "This is a custom scripted base for CSWG unit members.";
 //loadScreen		= "images\loadScreen.paa";
 missionGroup = "cswgData";
 
@@ -10,7 +10,7 @@ disabledAI = 1;
 skipLobby = 1;
 briefing = 0;
 
-disableChannels[] = {0,2,3,4,5};
+disableChannels[] = {0, 2, 3, 4, 5};
 enableDebugConsole[] = { "76561198003574272"};
 disableRandomization[] = {"AllVehicles"};
 
@@ -30,15 +30,15 @@ wreckRemovalMinTime = 3600;
 wreckRemovalMaxTime = 36000;
 
 class CfgFunctions {
-	class cswgAdminGui{
-		class adminGui{
+	class cswgAdminGui {
+		class adminGui {
 			file = "admin\gui";
 			class addKeybind {};
 			class openTablet {};
 			class giveZeusToPlayer {};
 		};
 	};
-	class cswgData{
+	class cswgData {
 		class data {
 			file = "data";
 			class getData {};
@@ -47,8 +47,8 @@ class CfgFunctions {
 			class saveMapData {};
 		};
 	};
-	class cswgEditor{
-		class editor{
+	class cswgEditor {
+		class editor {
 			file = "editor";
 			class addMapInfo {};
 			class checkAreaIsInArea {};
@@ -56,16 +56,17 @@ class CfgFunctions {
 			class showAreaOnMap {};
 		};
 	};
-	class cswgFob{
+	class cswgFob {
 		class fob {
 			file = "fob";
 			class spawnPlayer {};
 		};
 	};
-	class cswgFobEditor{
-		class fobEdit{
+	class cswgFobEditor {
+		class fobEdit {
 			file = "fob\editor";
 			class hintInfoRenew {};
+			class livePlacingPrefabSystem {};
 			class openMenu {};
 			class startEditorMode {};
 		};
@@ -104,7 +105,7 @@ class CfgFunctions {
 			class registerInSystem {};
 		};
 	}
-	class cswgSpecial{
+	class cswgSpecial {
 		class special {
 			file = "special";
 			class checkIsAdmin {};

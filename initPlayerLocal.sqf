@@ -1,4 +1,3 @@
-
 waitUntil { not isNull player };
 
 spawn cswgAdminGui_fnc_addKeybind;
@@ -9,6 +8,6 @@ spawn cswgAdminGui_fnc_addKeybind;
 sleep 1;
 
 ["testingEnviroment"] call cswgFobEditor_fnc_startEditorMode;
-waitUntil {!isNil "cswgspecial_dat_errorRadio"};
-cswgspecial_dat_errorRadio radioChannelAdd [player];
-cswgspecial_dat_infoRadio radioChannelAdd [player];
+waitUntil {!isNil "cswgSpecial_dat_errorRadio"};
+cswgSpecial_dat_errorRadio radioChannelAdd [player];
+cswgSpecial_dat_infoRadio radioChannelAdd [player];

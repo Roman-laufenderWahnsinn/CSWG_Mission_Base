@@ -7,6 +7,10 @@ private _text = "";
 {
 	if ((_x # 0) == _ctrl) exitWith {
 		_text = ctrlText (_x # 1);
+		if (_text isEqualTo "") then {
+			private _index = lbCurSel (_x # 1);
+			_text = (_x # 1) lbText _index;
+		};
 	};
 } forEach cswgGui_dat_linkedControls;
 

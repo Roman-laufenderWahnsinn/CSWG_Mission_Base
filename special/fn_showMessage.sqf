@@ -1,6 +1,6 @@
 // [message, type] call cswgSpecial_fnc_showMessage;
 
-params[
+params [
 	["_message", "", [""]],
 	["_type", "info", [""]]
 ];
@@ -11,10 +11,9 @@ if (_type isEqualTo "error") then {
 	_radioChannel = cswgspecial_dat_errorRadio;
 };
 switch (_type) do {
-	case "error": {_radioChannel = cswgspecial_dat_errorRadio;};
-	case "info": {_radioChannel = cswgspecial_dat_infoRadio;};
-	default { };
+	case "error": {_radioChannel = cswgSpecial_dat_errorRadio;};
+	case "info": {_radioChannel = cswgSpecial_dat_infoRadio;};
+	default {};
 };
-
 
 player customChat [_radioChannel, _message];

@@ -1,6 +1,6 @@
 // [fobName] call cswgFobEditor_fnc_startEditorMode;
 
-params[
+params [
 	["_newFobName", "", [""]]
 ];
 
@@ -26,8 +26,8 @@ private _illegalLetterUsed = "";
 if (_illegalLetters) exitWith {
 	if (_illegalLetterUsed isEqualTo " ") then {
 		["Error: name of FOB", "No space allowed in the name of the FOB.", "warning"] call cswgSpecial_fnc_coloredHints;
-	}else{
-		["Error: name of FOB", "Illegal letter used in name: ->"+_illegalLetterUsed+"<-", "warning"] call cswgSpecial_fnc_coloredHints;
+	} else {
+		["Error: name of FOB", "Illegal letter used in name: ->" + _illegalLetterUsed + "<-", "warning"] call cswgSpecial_fnc_coloredHints;
 	};
 };
 
@@ -35,8 +35,9 @@ closeDialog 1;
 
 cswgFobEditor_str_name = _newFobName;
 cswgFobEditor_dat_modeActive = true;
-cswgFobEditor_dat_onMapClickFeature = "none";
+cswgFobEditor_dat_featureText = "";
 cswgFobEditor_arr_missingSettings = ["fob area", "player spawn", "loadout table"];
+cswgFobEditor_arr_prefabsSystems = ["Prefabs", "fobSystems"] call cswgData_fnc_getData;
 
 (findDisplay 46) displayAddEventHandler ["KeyDown", {
 	params ["_displayOrControl", "_key", "_shift", "_ctrl", "_alt"];
