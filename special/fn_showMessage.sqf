@@ -12,6 +12,7 @@ if (_type isEqualTo "error") then {
 };
 switch (_type) do {
 	case "error": {_radioChannel = cswgSpecial_dat_errorRadio;};
+	case "warning": {_radioChannel = cswgSpecial_dat_warningRadio;};
 	case "info": {_radioChannel = cswgSpecial_dat_infoRadio;};
 	default {};
 };

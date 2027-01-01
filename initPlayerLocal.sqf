@@ -10,4 +10,5 @@ sleep 1;
 ["testingEnviroment"] call cswgFobEditor_fnc_startEditorMode;
 waitUntil {!isNil "cswgSpecial_dat_errorRadio"};
 cswgSpecial_dat_errorRadio radioChannelAdd [player];
+cswgSpecial_dat_warningRadio radioChannelAdd [player];
 cswgSpecial_dat_infoRadio radioChannelAdd [player];

@@ -11,7 +11,7 @@ private _inFrontOfPlayer = (getPosASL player) getPos [2, getDirVisual player];
 
 openMap false;
 closeDialog 1;
-["Object in preview mode. Press F10 to place down.", "info"] call cswgSpecial_fnc_showMessage;
+["Object in preview mode. LMB click to place.", "info"] call cswgSpecial_fnc_showMessage;
 
 cswgFobEditor_obj_liveVisual = _visualObject createVehicleLocal _inFrontOfPlayer;
 cswgFobEditor_bool_liveVisualFine = false;
@@ -25,7 +25,7 @@ cswgFobEditor_obj_liveVisual addEventHandler ["EpeContactStart", {
 
 [_inFrontOfPlayer] spawn {
 	private _lastPos = (_this # 0);
-	while {!dialog} do {
+	while {(inputMouse 0) != 1} do {
 		cswgFobEditor_obj_liveVisual setDir (getDirVisual player);
 		private _playerPosASL = getPosASL player;
 		private _inFrontOfPlayer = _playerPosASL getPos [2, getDirVisual player];
@@ -35,6 +35,10 @@ cswgFobEditor_obj_liveVisual addEventHandler ["EpeContactStart", {
 			cswgFobEditor_bool_liveVisualFine = true;
 			_lastPos = _inFrontOfPlayer;
 		};
+		if (dialog) exitWith {
+			cswgFobEditor_bool_liveVisualFine = false;
+			["Opened menu, stopped placing of object.", "warning"] call cswgSpecial_fnc_showMessage;
+		};
 		sleep 0.1;
 	};
 	private _finalPos = getPosASL cswgFobEditor_obj_liveVisual;
@@ -43,6 +47,11 @@ cswgFobEditor_obj_liveVisual addEventHandler ["EpeContactStart", {
 	if !(cswgFobEditor_bool_liveVisualFine) exitWith {
 		["Object could not pe placed. Retry please.", "error"] call cswgSpecial_fnc_showMessage;
 	};
+
+	if !(_finalPos inArea "fobEditor_centre") exitWith {
+		["You tried to place object out of FOB area. Retry please.", "error"] call cswgSpecial_fnc_showMessage;
+	};
+	systemChat "end of script";
 	// ToDo: check for fob area bounding, if fine push it in the prefabs array and place it local (or global?)
 	// I should maybe perform a check, where I place the object with the given coordinates and check for
 	// how much it moved, especaly vertical (horizontal up to 0.3 should be fine) to catch some bad
