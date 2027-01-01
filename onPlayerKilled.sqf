@@ -2,5 +2,4 @@
 
 params ["_player", "_killer"];
 
-call cswgFob_fnc_spawnPlayer;
-
+call RsssFob_fnc_spawnPlayer;

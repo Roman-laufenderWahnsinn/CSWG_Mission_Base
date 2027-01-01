@@ -1,4 +1,4 @@
-// [_targetUnit] remoteExec ["cswgAdminGui_fnc_giveZeusToPlayer", 2];
+// [_targetUnit] remoteExec ["rsssAdminGui_fnc_giveZeusToPlayer", 2];
 params ["_targetUnit"];
 
 if (!isServer) exitWith {};

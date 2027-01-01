@@ -19,7 +19,7 @@ class EditorData
 	};
 };
 binarizationWanted=0;
-sourceName="cswg";
+sourceName="RSSS";
 addons[]=
 {
 	"A3_Characters_F",
@@ -49,7 +49,7 @@ class AddonsMetaData
 randomSeed=14966846;
 class ScenarioData
 {
-	author="Trojan";
+	author="Roman 'Trojan' Löwe";
 	overviewText="You are a critical asset. Make it count!";
 	onLoadMission="You are a critical asset. Make it count!";
 	disabledAI=1;
@@ -86,7 +86,7 @@ class Mission
 	assetType="Free";
 	class Intel
 	{
-		briefingName="CSWG Cope Mission";
+		briefingName="Roman's Scripted Scenario Sandbox System";
 		resistanceWest=0;
 		timeOfChanges=1800.0002;
 		startWeather=0.30000001;

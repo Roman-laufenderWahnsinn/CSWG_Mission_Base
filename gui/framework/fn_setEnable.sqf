@@ -1,7 +1,7 @@
-// [setName, enableOrDisable] call cswgGui_fnc_setEnable;
+// [setName, enableOrDisable] call rsssGui_fnc_setEnable;
 #include "..\defines.hpp"
 
-params[
+params [
 	["_setName", "", [""]],
 	["_enable", true, [true]]
 ];
@@ -11,7 +11,7 @@ private "_setArray";
 	if (_setName == (_x # 0)) exitWith {
 		_setArray = _x;
 	};
-} forEach cswgGui_dat_controlSets;
+} forEach rsssGui_dat_controlSets;
 
 {
 	_x ctrlEnable _enable;

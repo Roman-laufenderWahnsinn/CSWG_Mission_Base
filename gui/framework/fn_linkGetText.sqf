@@ -1,4 +1,4 @@
-// [_thisOfCtrl] call cswgGui_fnc_linkGetText;
+// [_thisOfCtrl] call rsssGui_fnc_linkGetText;
 // returns: text of linked ctrl
 #include "..\defines.hpp"
 
@@ -12,6 +12,6 @@ private _text = "";
 			_text = (_x # 1) lbText _index;
 		};
 	};
-} forEach cswgGui_dat_linkedControls;
+} forEach rsssGui_dat_linkedControls;
 
 _text

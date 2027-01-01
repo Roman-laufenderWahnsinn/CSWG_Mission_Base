@@ -1,14 +1,14 @@
 waitUntil { not isNull player };
 
-spawn cswgAdminGui_fnc_addKeybind;
+spawn rsssAdminGui_fnc_addKeybind;
 
-//waitUntil{ not isNil "CSWG_FOB_playerSpawn" };
-//call cswgFob_fnc_spawnPlayer;
+//waitUntil{ not isNil "RSSS_FOB_playerSpawn" };
+//call rsssFob_fnc_spawnPlayer;
 
 sleep 1;
 
-["testingEnviroment"] call cswgFobEditor_fnc_startEditorMode;
-waitUntil {!isNil "cswgSpecial_dat_errorRadio"};
-cswgSpecial_dat_errorRadio radioChannelAdd [player];
-cswgSpecial_dat_warningRadio radioChannelAdd [player];
-cswgSpecial_dat_infoRadio radioChannelAdd [player];
+["testingEnviroment"] call rsssFobEditor_fnc_startEditorMode;
+waitUntil {!isNil "RsssSpecial_dat_errorRadio"};
+RsssSpecial_dat_errorRadio radioChannelAdd [player];
+RsssSpecial_dat_warningRadio radioChannelAdd [player];
+RsssSpecial_dat_infoRadio radioChannelAdd [player];

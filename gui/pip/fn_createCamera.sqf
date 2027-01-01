@@ -1,4 +1,4 @@
-// [position3D, direction, pictureCtrl] call cswgPip_fnc_createCamera;
+// [position3D, direction, pictureCtrl] call rsssPip_fnc_createCamera;
 
 _cam = "camera" camCreate [0, 0, 0];
 _cam cameraEffect ["Internal", "Back", "MyCameraFeed"];

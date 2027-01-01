@@ -1,13 +1,13 @@
-// [display, tabID, resetAll(opt)] call cswgGui_fnc_selectTab;
+// [display, tabID, resetAll(opt)] call rsssGui_fnc_selectTab;
 #include "..\defines.hpp"
 
-params[
+params [
 	["_display", nil, [displayNull]],
 	["_tab", -1, [0]],
 	["_resetAll", false, [true]]
 ];
 
-private _datArray = [_display] call cswgGuiI_fnc_getGuiDatArray;
+private _datArray = [_display] call rsssGuiI_fnc_getGuiDatArray;
 
 if (_resetAll) then {
 	for [{ _i = 3 }, { _i < (count _datArray) }, { _i = _i + 1 }] do {

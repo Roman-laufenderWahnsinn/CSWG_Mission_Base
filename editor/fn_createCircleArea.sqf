@@ -1,8 +1,8 @@
-// [pos2D, range] call cswgEditor_fnc_createCircleArea;
+// [pos2D, range] call rsssEditor_fnc_createCircleArea;
 // returns: areaData of circle
 
-params[
-	["_pos2D", nil, [[]], [2,3]],
+params [
+	["_pos2D", nil, [[]], [2, 3]],
 	["_range", nil, [0]]
 ];
 

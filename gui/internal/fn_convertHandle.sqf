@@ -1,8 +1,8 @@
-// [whatToConvert] call cswgGuiI_fnc_convertHandle;
+// [whatToConvert] call rsssGuiI_fnc_convertHandle;
 // returns: handle or string, the opposite of given
 #include "..\defines.hpp"
 
-params[
+params [
 	["_toBeConverted", nil, [0, displayNull]]
 ];
 
@@ -10,7 +10,7 @@ private _convertedResult = nil;
 
 switch (typeName _toBeConverted) do {
 	case "DISPLAY": {
-		if (_toBeConverted == (cswgGui_dat_activeDialog # 0)) then {
+		if (_toBeConverted == (rsssGui_dat_activeDialog # 0)) then {
 			_convertedResult = -1;
 		} else {
 			// huds
@@ -18,7 +18,7 @@ switch (typeName _toBeConverted) do {
 	};
 	case "SCALAR": {
 		if (_toBeConverted == -1) then {
-			_convertedResult = cswgGui_dat_activeDialog # 0;
+			_convertedResult = rsssGui_dat_activeDialog # 0;
 		} else {
 			// huds
 		};

@@ -1,13 +1,13 @@
-// [prefix, variable, data] call cswgData_fnc_getMapData;
+// [prefix, variable, data] call rsssData_fnc_getMapData;
 // returns: loaded data
 
-params[
+params [
 	["_prefix", nil, [""]],
 	["_variable", nil, [""]]
 ];
 
-private _fullVariableName = "cswg" + _prefix + "_" + worldName + "_" + _variable;
-diag_log ("[cswg info] cswgData_fnc_getMapData loading variable: " + _fullVariableName);
+private _fullVariableName = "rsss" + _prefix + "_" + worldName + "_" + _variable;
+diag_log ("[rsss info] rsssData_fnc_getMapData loading variable: " + _fullVariableName);
 
 private _data = missionProfileNamespace getVariable _fullVariableName;
 

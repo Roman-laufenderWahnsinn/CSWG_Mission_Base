@@ -1,13 +1,13 @@
-// [display, ctrl] call cswgGuiI_fnc_getPreviousCtrl;
+// [display, ctrl] call rsssGuiI_fnc_getPreviousCtrl;
 // returns: the ctrl registerd bevore the provided one
 #include "..\defines.hpp"
 
-params[
-	["_display", nil,[displayNull]],
+params [
+	["_display", nil, [displayNull]],
 	["_ctrl", nil, [controlNull]]
 ];
 
-private _datArray = [_display] call cswgGuiI_fnc_getGuiDatArray;
+private _datArray = [_display] call rsssGuiI_fnc_getGuiDatArray;
 // [dialogHandle, anchorType, activeTab, [tab#1 ctrl, ctrl, ctrl, ...],[tab#2 ctrl, ...], ...]
 private _index = 3;
 private _ctrlRes = controlNull;

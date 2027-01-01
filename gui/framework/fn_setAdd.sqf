@@ -1,15 +1,14 @@
-// [display, control, setName] call cswgGui_fnc_setAdd;
+// [display, control, setName] call rsssGui_fnc_setAdd;
 #include "..\defines.hpp"
 
-params[
+params [
 	["_display", nil, [displayNull]],
 	["_control", nil, [controlNull, []]],
 	["_setName", nil, [""]]
 ];
 
-
-if (isNil "cswgGui_dat_controlSets") then {
-	cswgGui_dat_controlSets = [];
+if (isNil "rsssGui_dat_controlSets") then {
+	rsssGui_dat_controlSets = [];
 };
 
 private _noEntryFound = true;
@@ -23,7 +22,7 @@ private _noEntryFound = true;
 		};
 		_noEntryFound = false;
 	};
-} forEach cswgGui_dat_controlSets;
+} forEach rsssGui_dat_controlSets;
 
 if (_noEntryFound) then {
 	private _newArray = [_setName, _display];
@@ -32,5 +31,5 @@ if (_noEntryFound) then {
 	} else {
 		_newArray pushBack _control;
 	};
-	cswgGui_dat_controlSets pushBack _newArray;
+	rsssGui_dat_controlSets pushBack _newArray;
 };

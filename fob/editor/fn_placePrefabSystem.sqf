@@ -1,4 +1,4 @@
-// [prefabData, posWorld, dir] call cswgFobEditor_fnc_placePrefabSystem;
+// [prefabData, posWorld, dir] call rsssFobEditor_fnc_placePrefabSystem;
 
 params [
 	["_prefabData", nil, [[]]],

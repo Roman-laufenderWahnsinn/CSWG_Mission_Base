@@ -1,4 +1,4 @@
-// [_this] call cswgGuiI_fnc_groupUpdate;
+// [_this] call rsssGuiI_fnc_groupUpdate;
 // important: should only be attached to controls and not used manualy
 #include "..\defines.hpp"
 
@@ -13,7 +13,7 @@ private "_groupArray";
 	if (_ctrl in _x) exitWith {
 		_groupArray = _x;
 	};
-} forEach cswgGui_dat_groupedControls;
+} forEach rsssGui_dat_groupedControls;
 
 {
 	if (_x != _ctrl) then {

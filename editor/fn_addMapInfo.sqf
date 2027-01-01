@@ -1,13 +1,12 @@
-// [pos2D, color, name, mapInfo, alternateIcon(opt)] call cswgEditor_fnc_addMapInfo;
+// [pos2D, color, name, mapInfo, alternateIcon(opt)] call rsssEditor_fnc_addMapInfo;
 
-params[
+params [
 	["_pos2D", nil, [[]]],
 	["_color", "#(1,0,1,1)", [""]],
 	["_name", "", [""]],
 	["_mapInfo", nil, [""]],
 	["_icon", nil, [""]]
 ];
-
 
 _name = _name + "_mapInfo";
 private _colorSplit = _color splitString ",";
@@ -19,7 +18,7 @@ _markerMapText setMarkerColorLocal _color;
 _markerMapText setMarkerShapeLocal "ICON";
 if (isNil "_icon") then {
 	_markerMapText setMarkerTypeLocal "mil_dot_noShadow";
-}else{
+} else {
 	_markerMapText setMarkerTypeLocal _icon;
 };
 _markerMapText setMarkerTextLocal _mapInfo;

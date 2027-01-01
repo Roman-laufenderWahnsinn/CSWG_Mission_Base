@@ -1,14 +1,14 @@
-// [displayHandle] call cswgGuiI_fnc_getGuiDatArray;
+// [displayHandle] call rsssGuiI_fnc_getGuiDatArray;
 // returns: dat array of display
 #include "..\defines.hpp"
 
-params[
+params [
 	["_display", nil, [displayNull]]
 ];
 
 private ["_returnArray"];
 
-if (_display == (cswgGui_dat_activeDialog # 0)) then {_returnArray = cswgGui_dat_activeDialog};
+if (_display == (rsssGui_dat_activeDialog # 0)) then {_returnArray = rsssGui_dat_activeDialog};
 // ToDo: hud arrays check and seach
 
 _returnArray

@@ -1,4 +1,4 @@
-// spawn cswgAdminGui_fnc_addKeybind;
+// spawn rsssAdminGui_fnc_addKeybind;
 
 waitUntil { !isNull (findDisplay 46) };
 
@@ -7,7 +7,7 @@ waitUntil { !isNull (findDisplay 46) };
 	params ["_displayOrControl", "_key", "_shift", "_ctrl", "_alt"];
 	// F11
 	if (_key isEqualTo 87) then {
-		call cswgAdminGui_fnc_openTablet;
+		call rsssAdminGui_fnc_openTablet;
 		true
 	};
 }];

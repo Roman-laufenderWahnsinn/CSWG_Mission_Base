@@ -1,7 +1,6 @@
-// [] call cswgFob_fnc_spawnPlayer;
+// [] call rsssFob_fnc_spawnPlayer;
 
-
-private _pos = CSWG_FOB_playerSpawn # 1;
+private _pos = RSSS_FOB_playerSpawn # 1;
 private _dir = random 360;
 
 private _oldBody = player;

@@ -1,4 +1,4 @@
-// [] call cswgSpecial_fnc_checkIsAdmin;
+// [] call rsssSpecial_fnc_checkIsAdmin;
 
 if (isServer) exitWith {
 	true
